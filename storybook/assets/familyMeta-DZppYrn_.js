@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";var t,n,r;function i(){return(i=e((()=>{t=[`agriculture`,`cosmos`,`funerary`,`judgement`,`light`,`scribe`,`sky`,`trade`,`water`],n={...Object.fromEntries(t.map(e=>[e,[`default`]])),water:[`nile`],light:[`lamplight`],judgement:[`lapis`]},r=e=>e})))()}export{r as i,n,i as r,t};
